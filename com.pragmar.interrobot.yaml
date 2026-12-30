@@ -53,5 +53,5 @@ modules:
 
       # x86_64 InterroBot build
       - type: archive
-        url: https://interro.bot/media/uploads/bin/interrobot-2.16.0.0.tar.gz
-        sha256: 192664c22d2efdc67d73cf376fe5d001a6b526ef38152a9ec1510ff7e4316aa1
+        url: https://interro.bot/media/uploads/bin/interrobot-2.16.1.0.tar.gz
+        sha256: 29e2fa330ae1a28b2bda679e72389cd84e99142cb0cd874a8e8af3dc9eeb96ff
